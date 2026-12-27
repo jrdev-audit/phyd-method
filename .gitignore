@@ -3,6 +3,9 @@ informe*
 *.pdf
 *.html
 
+# Excepción: el caso ficticio de ejemplo
+!ejemplos/compras-informe.html
+
 # Secretos y configuración local
 .env*
 *.key
