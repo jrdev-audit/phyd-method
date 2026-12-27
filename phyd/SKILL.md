@@ -123,7 +123,7 @@ Entrega el informe e indica que el tratamiento y el «después» están pendient
 
 ### Recortar como supuesto
 
-Antes de tratar, usa la skill Raptor Bull para ver qué pasos sobran: no conviene poner controles a un paso que se puede quitar. Si no está disponible, pregunta en cada paso si debe existir y qué pasaría sin él. No pidas permiso para analizarlos: son un supuesto y el proceso real no cambia.
+Antes de tratar, usa la skill [Raptor Bull](https://github.com/jrdev-audit/raptor-bull) para ver qué pasos sobran: no conviene poner controles a un paso que se puede quitar. Si no está disponible, pregunta en cada paso si debe existir y qué pasaría sin él. No pidas permiso para analizarlos: son un supuesto y el proceso real no cambia.
 
 Por cada recorte indica qué hacía el paso, por qué sobra, qué control se pierde y si el riesgo se mueve a otro paso. Clasifícalo:
 
